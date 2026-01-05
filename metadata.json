@@ -1,0 +1,7 @@
+{
+  "name": "SolvePath",
+  "description": "A research-backed platform powered by Gemini to discover evidence-based solutions for global challenges like hunger, poverty, and climate change.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
